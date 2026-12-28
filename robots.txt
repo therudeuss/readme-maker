@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://therudeuss.github.io/readme-maker/sitemap.xml

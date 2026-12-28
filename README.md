@@ -19,18 +19,21 @@ You fill the form on the left. The markdown on the right updates as you type, wi
 
 | Section | What you get |
 | --- | --- |
-| Template | Classic, Minimal, Badges or Table |
-| Header | Name and tagline |
+| Design | Template, badge style, accent colour |
+| Header | Name, tagline, pronouns, avatar, typing text, open to work badge |
 | About | Currently working on, learning, collaborating, ask me about, location, fun fact |
-| Social links | GitHub, X, LinkedIn, website, email as badges |
+| Links | 16 places: GitHub, X, LinkedIn, website, email, YouTube, Instagram, Telegram, Dev.to, Hashnode, Medium, CodePen, Stack Overflow, Kaggle, LeetCode, Discord |
 | Skills | Comma separated list, known names get their own logo and colour |
 | Projects | Repeatable rows with name, link, description and stack |
-| GitHub stats | Stats card, top languages, streak, trophies, profile views |
-| Support | Buy Me a Coffee and GitHub Sponsors |
+| GitHub stats | Stats card, top languages, streak, trophies, profile views, 8 card themes |
+| Extras | Random dev quote, activity graph, WakaTime stats |
+| Support | Buy Me a Coffee, GitHub Sponsors, Ko-fi, Patreon |
+| Custom section | Your own heading and markdown text |
 
 ## Features
 
 - Four templates: **Classic** (centered header with badges), **Minimal** (plain markdown, no images), **Badges** (badge-heavy, every section on) and **Table** (about shown as a clean table)
+- Badge style (for-the-badge, flat, flat-square, plastic, social) and an accent colour of your choice
 - **Import from GitHub**: type a username and the name, bio, location and links fill themselves from the GitHub API
 - Live rendered preview and a raw markdown tab
 - Copy to clipboard, or download `README.md` directly
@@ -60,6 +63,9 @@ Download `index.html` and open it in a browser. That is the whole app.
 | File | Purpose |
 | --- | --- |
 | `index.html` | The whole site — markup, styles and script in one file |
+| `og.png` | Social preview image |
+| `robots.txt` | Search engine rules |
+| `sitemap.xml` | Sitemap for search engines |
 | `README.md` | This file |
 
 ---
