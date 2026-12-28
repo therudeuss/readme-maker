@@ -31,6 +31,7 @@ You fill the form on the left. The markdown on the right updates as you type, wi
 ## Features
 
 - Three templates: **Classic** (centered header with badges), **Minimal** (plain markdown, no images) and **Badges** (badge-heavy, every section on)
+- **Import from GitHub**: type a username and the name, bio, location and links fill themselves from the GitHub API
 - Live rendered preview and a raw markdown tab
 - Copy to clipboard, or download `README.md` directly
 - 60+ skill names mapped to their logo and brand colour, anything else becomes a plain badge
