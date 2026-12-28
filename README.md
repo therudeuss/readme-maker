@@ -19,7 +19,7 @@ You fill the form on the left. The markdown on the right updates as you type, wi
 
 | Section | What you get |
 | --- | --- |
-| Template | Classic, Minimal or Badges |
+| Template | Classic, Minimal, Badges or Table |
 | Header | Name and tagline |
 | About | Currently working on, learning, collaborating, ask me about, location, fun fact |
 | Social links | GitHub, X, LinkedIn, website, email as badges |
@@ -30,12 +30,14 @@ You fill the form on the left. The markdown on the right updates as you type, wi
 
 ## Features
 
-- Three templates: **Classic** (centered header with badges), **Minimal** (plain markdown, no images) and **Badges** (badge-heavy, every section on)
+- Four templates: **Classic** (centered header with badges), **Minimal** (plain markdown, no images), **Badges** (badge-heavy, every section on) and **Table** (about shown as a clean table)
 - **Import from GitHub**: type a username and the name, bio, location and links fill themselves from the GitHub API
 - Live rendered preview and a raw markdown tab
 - Copy to clipboard, or download `README.md` directly
 - 60+ skill names mapped to their logo and brand colour, anything else becomes a plain badge
 - Your inputs are saved in `localStorage`, so a refresh keeps your work
+- Move sections up and down with the arrows on each heading — the markdown follows the same order
+- Dark and light theme, follows your system setting until you pick one
 - Sample data and Reset buttons
 - Single file, no build step, no external JavaScript library
 - Works offline once loaded
